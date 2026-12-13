@@ -1,6 +1,6 @@
 from datetime import timedelta
 
-from anomalyguard.orchestrator import Orchestrator
+from anomalyguard.entrada.orchestrator import Orchestrator
 from tests.helpers import START, alert, world
 
 

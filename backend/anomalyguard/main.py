@@ -2,20 +2,20 @@ import logging
 from contextlib import asynccontextmanager
 from datetime import datetime, timezone
 
-from .api import create_app
-from .calm import CalmGate, PrometheusProbe
-from .campaign import CampaignEngine
-from .config import Settings
-from .connectors import build_collector
-from .demo import CATALOG, DemoIncidents
-from .events import EventHub
-from .flags import FlagClient
-from .gemini import GeminiClient
-from .narrator import ModelSpec, Narrator
-from .orchestrator import Orchestrator
-from .runner import Runner
-from .service import Investigations
-from .store import PostgresStore
+from anomalyguard.saida.api import create_app
+from anomalyguard.avaliacao.calm import CalmGate, PrometheusProbe
+from anomalyguard.avaliacao.campaign import CampaignEngine
+from anomalyguard.config import Settings
+from anomalyguard.coleta.connectors import build_collector
+from anomalyguard.avaliacao.demo import CATALOG, DemoIncidents
+from anomalyguard.saida.events import EventHub
+from anomalyguard.avaliacao.flags import FlagClient
+from anomalyguard.explicacao.gemini import GeminiClient
+from anomalyguard.explicacao.narrator import ModelSpec, Narrator
+from anomalyguard.entrada.orchestrator import Orchestrator
+from anomalyguard.entrada.runner import Runner
+from anomalyguard.entrada.service import Investigations
+from anomalyguard.saida.store import PostgresStore
 
 
 def utc_now():

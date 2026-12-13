@@ -3,8 +3,8 @@ from datetime import datetime, timezone
 import numpy as np
 import pandas as pd
 
-from anomalyguard import snapshot
-from anomalyguard.windows import Plan
+from anomalyguard.coleta import snapshot
+from anomalyguard.coleta.windows import Plan
 from tests.helpers import synthetic_case
 
 PLAN = Plan(datetime(2026, 11, 22, 17, 30, 5, tzinfo=timezone.utc), 600, 315, 180)
@@ -41,7 +41,7 @@ def test_the_packed_snapshot_is_small():
 
 
 def test_replaying_the_frozen_tables_gives_the_same_ranking():
-    from anomalyguard.analysis import analyze_full
+    from anomalyguard.analise.analysis import analyze_full
     from tests.synthetic import t_alert
     plan = Plan(datetime.fromtimestamp(t_alert(), timezone.utc), 600, 315, 180)
     frames, prepared = synthetic_case()

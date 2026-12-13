@@ -104,7 +104,7 @@ def test_advancing_publishes_stage_log_and_summary_events():
 
 
 def test_the_result_publishes_the_suspects_and_moves_to_the_report_stage():
-    from anomalyguard.analysis import AnalysisResult
+    from anomalyguard.analise.analysis import AnalysisResult
     service, store, hub, *_ = world()
     identifier = service.ingest(alert()).investigation_id
     topic = Recorder(hub, identifier)
@@ -228,7 +228,7 @@ def test_the_summary_events_carry_the_evaluation_once_the_investigation_complete
     clock.advance(180)
     identifier = service.ingest(alert(starts_at=clock.now)).investigation_id
     topic = Recorder(hub, "*")
-    from anomalyguard.analysis import AnalysisResult
+    from anomalyguard.analise.analysis import AnalysisResult
     service.analysis_done(identifier, AnalysisResult([SUSPECT], {}, [], [], [EVIDENCE], [], RANKING))
     service.finish(identifier, {"state": "ready", "kind": "fixed", "verified": None, "headline": "h", "paragraphs": [], "evidence": [], "failure_reason": None})
     last = topic.events[-1]["data"]["gabarito"]

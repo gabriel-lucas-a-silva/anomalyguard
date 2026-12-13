@@ -2,8 +2,8 @@ import logging
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import replace
 
-from . import views
-from .analysis import AnalysisError, replay_analysis, run_analysis
+from anomalyguard.saida import views
+from anomalyguard.analise.analysis import AnalysisError, replay_analysis, run_analysis
 
 log = logging.getLogger("anomalyguard.runner")
 

@@ -1,4 +1,4 @@
-"""Equivalência entre a parte reescrita do TORAI (anomalyguard.torai.analyze)
+"""Equivalência entre a parte reescrita do TORAI (anomalyguard.analise.torai.analyze)
 e a função original torai() do RCAEval, nos casos publicados pelos autores.
 
 Precisa do código e dos dados do RCAEval (figshare 31938495 e 31925976).
@@ -74,7 +74,7 @@ def frontend_named_alike(payload):
 
 def both_rankings(path, system):
     from RCAEval.e2e.torai import torai
-    from anomalyguard.torai import analyze
+    from anomalyguard.analise.torai import analyze
 
     payload, inject_time = load(path)
     np.random.seed(0)

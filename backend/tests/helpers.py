@@ -31,11 +31,11 @@ def synthetic_case(**kwargs):
 
 from datetime import datetime, timedelta, timezone
 
-from anomalyguard.alerts import normalize
+from anomalyguard.entrada.alerts import normalize
 from anomalyguard.config import Settings
-from anomalyguard.events import EventHub
-from anomalyguard.service import Investigations
-from anomalyguard.store import MemoryStore
+from anomalyguard.saida.events import EventHub
+from anomalyguard.entrada.service import Investigations
+from anomalyguard.saida.store import MemoryStore
 
 START = datetime(2026, 11, 22, 2, 6, 40, tzinfo=timezone.utc)
 

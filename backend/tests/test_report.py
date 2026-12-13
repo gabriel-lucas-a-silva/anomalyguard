@@ -1,5 +1,5 @@
-from anomalyguard.report import fixed_report
-from anomalyguard.verifier import verify
+from anomalyguard.explicacao.report import fixed_report
+from anomalyguard.explicacao.verifier import verify
 from tests.helpers import EVIDENCE, SUSPECT
 
 CONTEXT = {

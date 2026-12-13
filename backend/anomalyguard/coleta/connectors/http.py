@@ -3,7 +3,7 @@ import time
 import urllib.error
 import urllib.request
 
-from .base import SourceError, SourceUnavailable
+from anomalyguard.coleta.connectors.base import SourceError, SourceUnavailable
 
 
 class HttpClient:

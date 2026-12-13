@@ -3,10 +3,10 @@ from dataclasses import dataclass
 from datetime import timedelta
 from typing import Optional
 
-from . import views
-from .alerts import margin_from
-from .events import GLOBAL_TOPIC
-from .store import TERMINAL
+from anomalyguard.saida import views
+from anomalyguard.entrada.alerts import margin_from
+from anomalyguard.saida.events import GLOBAL_TOPIC
+from anomalyguard.saida.store import TERMINAL
 
 
 class ReplayNotFound(Exception):

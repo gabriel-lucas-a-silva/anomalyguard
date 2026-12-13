@@ -1,7 +1,7 @@
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 
-from .base import STATUS_PARTIAL
+from anomalyguard.coleta.connectors.base import STATUS_PARTIAL
 
 ESSENTIAL_KINDS = ("metrics",)
 

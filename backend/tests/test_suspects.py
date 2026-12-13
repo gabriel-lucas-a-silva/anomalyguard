@@ -2,9 +2,9 @@ from datetime import datetime, timezone
 
 import pytest
 
-from anomalyguard import suspects
-from anomalyguard.analysis import analyze_full, analyze_tables, build_limitations
-from anomalyguard.windows import Plan
+from anomalyguard.analise import suspects
+from anomalyguard.analise.analysis import analyze_full, analyze_tables, build_limitations
+from anomalyguard.coleta.windows import Plan
 from tests.helpers import synthetic_case
 from tests.synthetic import t_alert
 

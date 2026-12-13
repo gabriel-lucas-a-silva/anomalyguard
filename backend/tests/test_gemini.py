@@ -4,7 +4,7 @@ import urllib.error
 
 import pytest
 
-from anomalyguard.gemini import GeminiClient, GeminiError
+from anomalyguard.explicacao.gemini import GeminiClient, GeminiError
 
 
 class FakeResponse(list):

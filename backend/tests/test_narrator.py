@@ -1,5 +1,5 @@
-from anomalyguard.gemini import GeminiError
-from anomalyguard.narrator import ModelSpec, Narrator, ParagraphSplitter, build_prompt
+from anomalyguard.explicacao.gemini import GeminiError
+from anomalyguard.explicacao.narrator import ModelSpec, Narrator, ParagraphSplitter, build_prompt
 from tests.helpers import EVIDENCE, SUSPECT
 
 CONTEXT = {

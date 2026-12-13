@@ -1,8 +1,8 @@
 import time
 
-from .base import Connector, FetchResult, Health, LogRecord, STATUS_OK, STATUS_PARTIAL, SourceError, SourceUnavailable, iso
-from .http import HttpClient
-from .service_map import ServiceMap
+from anomalyguard.coleta.connectors.base import Connector, FetchResult, Health, LogRecord, STATUS_OK, STATUS_PARTIAL, SourceError, SourceUnavailable, iso
+from anomalyguard.coleta.connectors.http import HttpClient
+from anomalyguard.coleta.connectors.service_map import ServiceMap
 
 
 class OpenSearchConnector(Connector):

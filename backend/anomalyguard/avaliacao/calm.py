@@ -2,8 +2,8 @@ import logging
 import math
 import urllib.parse
 
-from .connectors.base import SourceError, SourceUnavailable
-from .connectors.http import HttpClient
+from anomalyguard.coleta.connectors.base import SourceError, SourceUnavailable
+from anomalyguard.coleta.connectors.http import HttpClient
 
 ERROR_RATE = 'sum(rate(http_server_request_duration_seconds_count{service_name="frontend",http_response_status_code=~"[45].."}[2m]))'
 REQUEST_RATE = 'sum(rate(http_server_request_duration_seconds_count{service_name="frontend"}[2m]))'

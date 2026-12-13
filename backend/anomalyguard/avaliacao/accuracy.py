@@ -1,6 +1,6 @@
 import math
 
-from . import views
+from anomalyguard.saida import views
 
 Z95 = 1.96
 TOP_THREE = 3

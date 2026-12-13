@@ -1,4 +1,4 @@
-from anomalyguard.verifier import parse_number, verify
+from anomalyguard.explicacao.verifier import parse_number, verify
 
 EVIDENCE = [
     {"id": 1, "service": "payment", "normal_median": 0.0, "incident_max": 11.0, "ratio": None},

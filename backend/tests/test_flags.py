@@ -4,7 +4,7 @@ import urllib.error
 
 import pytest
 
-from anomalyguard.flags import FlagClient, FlagError
+from anomalyguard.avaliacao.flags import FlagClient, FlagError
 
 FLAGS = {"flags": {"paymentFailure": {"defaultVariant": "off", "state": "ENABLED", "variants": {"off": False, "100%": True, "50%": True}},
                    "adFailure": {"defaultVariant": "off", "variants": {"off": False, "on": True}}}}

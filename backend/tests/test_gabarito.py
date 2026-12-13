@@ -1,6 +1,6 @@
 import pytest
 
-from anomalyguard import gabarito
+from anomalyguard.avaliacao import gabarito
 
 TRUTH = {"root_cause_service": "payment", "fault_kind": "payment_failure", "expected_signal": "trace_err", "source": "simulation"}
 RANKING = [{"position": 1, "service": "frontend", "score": 0.23}, {"position": 2, "service": "payment", "score": 0.2}, {"position": 3, "service": "checkout", "score": 0.19},
@@ -75,7 +75,7 @@ def test_the_summary_of_nothing_is_all_zeros():
     assert gabarito.summarize([]) == {"labeled": 0, "evaluated": 0, "top1": 0, "top3": 0, "pending": 0, "no_result": 0}
 
 
-@pytest.mark.parametrize("module", ["analysis", "torai", "prepare", "adapt", "suspects", "narrator", "report", "verifier", "gemini", "windows", "connectors/prometheus", "connectors/opensearch"])
+@pytest.mark.parametrize("module", ["analise/analysis", "analise/torai", "coleta/prepare", "coleta/adapt", "analise/suspects", "explicacao/narrator", "explicacao/report", "explicacao/verifier", "explicacao/gemini", "coleta/windows", "coleta/connectors/prometheus", "coleta/connectors/opensearch"])
 def test_the_rca_engine_and_the_narrator_never_touch_the_truth(module):
     import pathlib
     source = (pathlib.Path(__file__).resolve().parents[1] / "anomalyguard" / (module + ".py")).read_text(encoding="utf-8").lower()

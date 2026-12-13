@@ -2,8 +2,8 @@ from types import SimpleNamespace
 
 import numpy as np
 
-from anomalyguard.connectors.base import MetricSeries
-from anomalyguard.prepare import Grid, prepare
+from anomalyguard.coleta.connectors.base import MetricSeries
+from anomalyguard.coleta.prepare import Grid, prepare
 
 START = 1_796_220_000
 BINS = 40

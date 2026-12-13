@@ -2,10 +2,12 @@ import time
 from dataclasses import dataclass, field
 from datetime import datetime
 
-from . import adapt, snapshot, torai
-from .prepare import Grid, prepare
-from .suspects import build_suspects
-from .windows import Plan
+from anomalyguard.coleta import adapt
+from anomalyguard.coleta import snapshot
+from anomalyguard.analise import torai
+from anomalyguard.coleta.prepare import Grid, prepare
+from anomalyguard.analise.suspects import build_suspects
+from anomalyguard.coleta.windows import Plan
 
 MIN_COVERAGE = 0.5
 

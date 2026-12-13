@@ -5,7 +5,7 @@ from datetime import timedelta
 import psycopg2
 import psycopg2.extras
 
-from . import snapshot as snapshots
+from anomalyguard.coleta import snapshot as snapshots
 
 STAGES = {"received": 0, "waiting": 1, "collecting": 2, "preparing": 3, "analyzing": 4, "explaining": 5, "completed": 6}
 TERMINAL = ("completed", "failed")

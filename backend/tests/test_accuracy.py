@@ -1,7 +1,7 @@
 from datetime import datetime, timezone
 
-from anomalyguard import accuracy
-from anomalyguard.demo import CATALOG
+from anomalyguard.avaliacao import accuracy
+from anomalyguard.avaliacao.demo import CATALOG
 
 
 def case(kind="payment_failure", status="evaluated", rank=1, top="payment", cause="payment", minute=0, state="done"):

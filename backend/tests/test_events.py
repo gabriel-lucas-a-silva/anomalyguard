@@ -1,4 +1,4 @@
-from anomalyguard.events import EventHub, encode
+from anomalyguard.saida.events import EventHub, encode
 
 
 def test_an_event_reaches_only_the_matching_topic():
