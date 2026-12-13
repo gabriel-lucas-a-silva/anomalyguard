@@ -5,8 +5,8 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from anomalyguard.analysis import AnalysisError, check_coverage, coverage
-from anomalyguard.windows import Plan
+from anomalyguard.analise.analysis import AnalysisError, check_coverage, coverage
+from anomalyguard.coleta.windows import Plan
 
 T = datetime(2026, 11, 21, 14, 3, 10, tzinfo=timezone.utc)
 PLAN = Plan(T, 600, 315, 180)

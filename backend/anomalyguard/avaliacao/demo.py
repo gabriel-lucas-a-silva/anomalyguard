@@ -2,8 +2,8 @@ import logging
 import threading
 from datetime import timedelta
 
-from . import views
-from .flags import FlagError
+from anomalyguard.saida import views
+from anomalyguard.avaliacao.flags import FlagError
 
 log = logging.getLogger("anomalyguard.demo")
 

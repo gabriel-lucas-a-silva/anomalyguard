@@ -2,9 +2,9 @@ import re
 import time
 import urllib.parse
 
-from .base import (Budget, Connector, FetchResult, Health, MetricSeries, STATUS_OK, STATUS_PARTIAL, SourceError, SourceUnavailable)
-from .http import HttpClient
-from .service_map import ServiceMap
+from anomalyguard.coleta.connectors.base import (Budget, Connector, FetchResult, Health, MetricSeries, STATUS_OK, STATUS_PARTIAL, SourceError, SourceUnavailable)
+from anomalyguard.coleta.connectors.http import HttpClient
+from anomalyguard.coleta.connectors.service_map import ServiceMap
 
 DEFAULT_EXCLUDE = r"^(otelcol_|otel_sdk_|prometheus_|go_|promhttp_|scrape_|jaeger_|grafana_|opensearch_|process_runtime_go)"
 

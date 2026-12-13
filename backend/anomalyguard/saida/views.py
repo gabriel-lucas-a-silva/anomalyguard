@@ -1,7 +1,7 @@
 from datetime import timezone
 
-from . import gabarito
-from .store import STAGES
+from anomalyguard.avaliacao import gabarito
+from anomalyguard.saida.store import STAGES
 
 
 def to_iso(value):

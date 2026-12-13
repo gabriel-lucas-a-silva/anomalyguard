@@ -4,9 +4,9 @@ import time
 from dataclasses import dataclass
 from typing import Optional
 
-from .gemini import GeminiError
-from .report import fixed_report
-from .verifier import verify
+from anomalyguard.explicacao.gemini import GeminiError
+from anomalyguard.explicacao.report import fixed_report
+from anomalyguard.explicacao.verifier import verify
 
 PROMPT_VERSION = "v1"
 MAX_ATTEMPTS = 2

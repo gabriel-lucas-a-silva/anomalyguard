@@ -2,7 +2,7 @@ from datetime import datetime, timezone
 
 import pytest
 
-from anomalyguard.alerts import InvalidAlert, margin_from, normalize, parse_webhook
+from anomalyguard.entrada.alerts import InvalidAlert, margin_from, normalize, parse_webhook
 from tests.helpers import raw_alert
 
 

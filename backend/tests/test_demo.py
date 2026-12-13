@@ -2,8 +2,8 @@ from datetime import timedelta
 
 import pytest
 
-from anomalyguard.demo import CATALOG, DemoConflict, DemoDisabled, DemoIncidents, DemoUnknownFault
-from anomalyguard.flags import FlagError
+from anomalyguard.avaliacao.demo import CATALOG, DemoConflict, DemoDisabled, DemoIncidents, DemoUnknownFault
+from anomalyguard.avaliacao.flags import FlagError
 from tests.helpers import FakeClock, alert, settings, world
 
 

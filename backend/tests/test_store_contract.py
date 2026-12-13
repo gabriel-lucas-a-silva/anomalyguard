@@ -3,7 +3,7 @@ from datetime import datetime, timedelta, timezone
 
 import pytest
 
-from anomalyguard.store import MemoryStore, PostgresStore
+from anomalyguard.saida.store import MemoryStore, PostgresStore
 from tests.helpers import START, alert
 
 NARRATIVE = {"state": "ready", "kind": "llm", "verified": True, "headline": "h", "paragraphs": ["p [1]"], "evidence": [], "failure_reason": None}

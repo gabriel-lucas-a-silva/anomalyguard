@@ -1,6 +1,6 @@
 from datetime import datetime, timedelta, timezone
 
-from anomalyguard.windows import Plan
+from anomalyguard.coleta.windows import Plan
 
 T = datetime(2026, 11, 21, 14, 3, 10, tzinfo=timezone.utc)
 

@@ -1,9 +1,9 @@
 import pytest
 from fastapi.testclient import TestClient
 
-from anomalyguard.api import create_app
-from anomalyguard.demo import DemoIncidents
-from anomalyguard.flags import FlagError
+from anomalyguard.saida.api import create_app
+from anomalyguard.avaliacao.demo import DemoIncidents
+from anomalyguard.avaliacao.flags import FlagError
 from tests.helpers import EVIDENCE, RANKING, START, SUSPECT, completed_with_ranking, finish_row, raw_alert, world
 
 HEADERS = {"Authorization": "Bearer secret"}
@@ -470,7 +470,7 @@ def test_a_simulation_needs_the_fault_to_be_chosen():
 def campaign_parts():
     import random
 
-    from anomalyguard.campaign import CampaignEngine
+    from anomalyguard.avaliacao.campaign import CampaignEngine
     from tests.test_campaign import FakeFlags as CampaignFlags, FakeGate, FakeScheduler
 
     service, store, hub, clock, config = world(demo_mode=True)

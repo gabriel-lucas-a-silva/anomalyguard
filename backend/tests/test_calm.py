@@ -1,7 +1,7 @@
 from datetime import timedelta
 
-from anomalyguard.calm import CalmGate
-from anomalyguard.connectors.base import SourceUnavailable
+from anomalyguard.avaliacao.calm import CalmGate
+from anomalyguard.coleta.connectors.base import SourceUnavailable
 from tests.helpers import FakeClock
 
 

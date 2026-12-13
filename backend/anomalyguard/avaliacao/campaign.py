@@ -3,10 +3,12 @@ import random
 import threading
 from datetime import timedelta
 
-from . import accuracy, gabarito, views
-from .demo import CATALOG, DemoConflict
-from .events import GLOBAL_TOPIC
-from .flags import FlagError
+from anomalyguard.avaliacao import accuracy
+from anomalyguard.avaliacao import gabarito
+from anomalyguard.saida import views
+from anomalyguard.avaliacao.demo import CATALOG, DemoConflict
+from anomalyguard.saida.events import GLOBAL_TOPIC
+from anomalyguard.avaliacao.flags import FlagError
 
 log = logging.getLogger("anomalyguard.campaign")
 

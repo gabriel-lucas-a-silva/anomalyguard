@@ -3,9 +3,9 @@ from datetime import timedelta
 
 import pytest
 
-from anomalyguard.campaign import CampaignConflict, CampaignEngine, CampaignInvalid, CampaignNotFound
-from anomalyguard.demo import CATALOG, DemoConflict, DemoIncidents
-from anomalyguard.flags import FlagError
+from anomalyguard.avaliacao.campaign import CampaignConflict, CampaignEngine, CampaignInvalid, CampaignNotFound
+from anomalyguard.avaliacao.demo import CATALOG, DemoConflict, DemoIncidents
+from anomalyguard.avaliacao.flags import FlagError
 from tests.helpers import RANKING, alert, completed_with_ranking, world
 
 

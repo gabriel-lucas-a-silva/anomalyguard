@@ -2,11 +2,11 @@ from datetime import datetime, timezone
 
 import pytest
 
-from anomalyguard import snapshot
-from anomalyguard.analysis import AnalysisResult, analyze_full
-from anomalyguard.runner import Runner
-from anomalyguard.service import ReplayConflict, ReplayNotFound
-from anomalyguard.windows import Plan
+from anomalyguard.coleta import snapshot
+from anomalyguard.analise.analysis import AnalysisResult, analyze_full
+from anomalyguard.entrada.runner import Runner
+from anomalyguard.entrada.service import ReplayConflict, ReplayNotFound
+from anomalyguard.coleta.windows import Plan
 from tests.helpers import alert, synthetic_case, world
 from tests.synthetic import t_alert
 

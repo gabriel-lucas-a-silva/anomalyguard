@@ -2,9 +2,9 @@ from datetime import timedelta
 
 import pytest
 
-from anomalyguard import runner as runner_module
-from anomalyguard.analysis import AnalysisError, AnalysisResult
-from anomalyguard.runner import Runner
+from anomalyguard.entrada import runner as runner_module
+from anomalyguard.analise.analysis import AnalysisError, AnalysisResult
+from anomalyguard.entrada.runner import Runner
 from tests.helpers import EVIDENCE, START, SUSPECT, Recorder, alert, world
 
 

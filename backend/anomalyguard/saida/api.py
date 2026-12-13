@@ -11,14 +11,15 @@ from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, Field
 from starlette.concurrency import run_in_threadpool
 
-from . import gabarito, views
-from .alerts import CanonicalAlert, InvalidAlert, parse_webhook
-from .campaign import CampaignConflict, CampaignInvalid, CampaignNotFound
-from .demo import DemoConflict, DemoDisabled, DemoUnknownFault
-from .events import GLOBAL_TOPIC, encode
-from .flags import FlagError
-from .service import DeleteBusy, DeleteNotFound, ReplayConflict, ReplayNotFound
-from .store import STATE_FILTERS
+from anomalyguard.avaliacao import gabarito
+from anomalyguard.saida import views
+from anomalyguard.entrada.alerts import CanonicalAlert, InvalidAlert, parse_webhook
+from anomalyguard.avaliacao.campaign import CampaignConflict, CampaignInvalid, CampaignNotFound
+from anomalyguard.avaliacao.demo import DemoConflict, DemoDisabled, DemoUnknownFault
+from anomalyguard.saida.events import GLOBAL_TOPIC, encode
+from anomalyguard.avaliacao.flags import FlagError
+from anomalyguard.entrada.service import DeleteBusy, DeleteNotFound, ReplayConflict, ReplayNotFound
+from anomalyguard.saida.store import STATE_FILTERS
 
 MAX_LIMIT = 200
 MAX_WEBHOOK_BYTES = 1_000_000

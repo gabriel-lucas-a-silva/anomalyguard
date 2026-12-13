@@ -1,7 +1,7 @@
 from dataclasses import dataclass
 from datetime import timedelta
 
-from .connectors.base import Window
+from anomalyguard.coleta.connectors.base import Window
 
 
 @dataclass(frozen=True)
